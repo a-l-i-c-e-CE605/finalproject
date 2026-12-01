@@ -73,6 +73,7 @@
 <section class="level2"><h2 id="project-overview">Project overview<a class="anchor" aria-label="anchor" href="#project-overview"></a>
 </h2>
 <p>For my final project, I plan to examine how homicide and firearm mortality rates vary across U.S. states and over time. I am interested in whether states differ only in their mortality rates or also in how those rates change from year to year. The two measures are related but not identical, so studying them side by side may help put their geographic and temporal patterns into context. The project will focus on describing these patterns and their limitations rather than drawing causal conclusions.</p>
+<p>Previous research using CDC mortality data has documented substantial variation in firearm mortality trends across states <span class="citation" data-cites="Goldstick2019">(<a href="#ref-Goldstick2019" role="doc-biblioref">Goldstick et al. 2019</a>)</span>. Another study compared firearm and nonfirearm homicide and suicide rates by state, showing why it is important to distinguish between types of deaths when interpreting geographic differences <span class="citation" data-cites="Riddell2018">(<a href="#ref-Riddell2018" role="doc-biblioref">Riddell et al. 2018</a>)</span>. These studies motivate my comparison of homicide and firearm mortality patterns, although my project will use the datasets provided in BST260 and focus on descriptive analysis.</p>
 </section><section class="level2"><h2 id="data-and-research-questions">Data and research questions<a class="anchor" aria-label="anchor" href="#data-and-research-questions"></a>
 </h2>
 <p>I will use two datasets provided with the BST260 project template: <code>cdcmurd</code>, which contains homicide mortality data, and <code>cdcfiremort</code>, which contains firearm mortality data. Both are described in the package documentation as state-level data from the CDC’s National Center for Health Statistics (NCHS). The relevant CDC <em>Stats of the States</em> pages are <a href="https://www.cdc.gov/nchs/state-stats/deaths/homicide.html" class="external-link">Homicide Mortality</a> and <a href="https://www.cdc.gov/nchs/state-stats/deaths/firearms.html" class="external-link">Firearm Mortality</a>. These pages identify CDC WONDER and National Vital Statistics System mortality data as their underlying sources. I will use the versions bundled in <code>finalproject</code> and document their actual year ranges, variable definitions, and coverage, rather than assume that the packaged data contain all years shown on the current CDC pages.</p>
@@ -91,6 +92,21 @@
 </section><section class="level2"><h2 id="planned-final-deliverables">Planned final deliverables<a class="anchor" aria-label="anchor" href="#planned-final-deliverables"></a>
 </h2>
 <p>I will prepare two Quarto vignettes in the <code>finalproject</code> R package: one analyzing <code>cdcmurd</code> and the other analyzing <code>cdcfiremort</code>. Each vignette will include the data source and provenance, any cleaning decisions, descriptive statistics and visualizations, an interpretation of the findings, and a discussion of uncertainty and limitations. I also plan to write small reusable R functions for checks and summaries that apply to both datasets. The code and vignettes will be available in the public GitHub repository, and the completed reports will be published through the package’s pkgdown website.</p>
+</section><section class="level2"><h2 id="appendix-ai-usage">Appendix: AI Usage<a class="anchor" aria-label="anchor" href="#appendix-ai-usage"></a>
+</h2>
+<p>I used ChatGPT to help add the bibliography configuration to my Quarto proposal. I provided my proposal.qmd file and two references I had selected, with the following prompt:</p>
+<p>Here are two references I found for my project (proposal.qmd attached):</p>
+<p>Reference 1: Goldstick, Jason E., April Zeoli, Christina Mair, and Rebecca M. Cunningham. “US Firearm-Related Mortality: National, State, and Population Trends, 1999–2017.” Health Affairs 38, no. 10 (2019): 1646–1652. https://doi.org/10.1377/hlthaff.2019.00258.</p>
+<p>Reference 2: Riddell, Corinne A., Sam Harper, Magdalena Cerdá, et al. “Comparison of Rates of Firearm and Nonfirearm Homicide and Suicide in Black and White Non-Hispanic Men, by U.S. State.” Annals of Internal Medicine 168 (2018): 712–720. https://doi.org/10.7326/M17-2976.</p>
+<p>Help me add a bibliography: refs.bib section to my QMD file.</p>
+<div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-Goldstick2019" class="csl-entry" role="listitem">
+Goldstick, Jason E., April Zeoli, Christina Mair, and Rebecca M. Cunningham. 2019. <span>“<span>US</span> Firearm-Related Mortality: National, State, and Population Trends, 1999–2017.”</span> <em>Health Affairs</em> 38 (10): 1646–52. <a href="https://doi.org/10.1377/hlthaff.2019.00258" class="external-link">https://doi.org/10.1377/hlthaff.2019.00258</a>.
+</div>
+<div id="ref-Riddell2018" class="csl-entry" role="listitem">
+Riddell, Corinne A., Sam Harper, Magdalena Cerdá, and Jay S. Kaufman. 2018. <span>“Comparison of Rates of Firearm and Nonfirearm Homicide and Suicide in Black and White Non-Hispanic Men, by <span>U.S.</span> State.”</span> <em>Annals of Internal Medicine</em> 168 (10): 712–20. <a href="https://doi.org/10.7326/M17-2976" class="external-link">https://doi.org/10.7326/M17-2976</a>.
+</div>
+</div>
 </section><script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);

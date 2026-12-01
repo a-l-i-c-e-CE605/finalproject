@@ -13,6 +13,16 @@ geographic and temporal patterns into context. The project will focus on
 describing these patterns and their limitations rather than drawing
 causal conclusions.
 
+Previous research using CDC mortality data has documented substantial
+variation in firearm mortality trends across states ([Goldstick et al.
+2019](#ref-Goldstick2019)). Another study compared firearm and
+nonfirearm homicide and suicide rates by state, showing why it is
+important to distinguish between types of deaths when interpreting
+geographic differences ([Riddell et al. 2018](#ref-Riddell2018)). These
+studies motivate my comparison of homicide and firearm mortality
+patterns, although my project will use the datasets provided in BST260
+and focus on descriptive analysis.
+
 ## Data and research questions
 
 I will use two datasets provided with the BST260 project template:
@@ -113,3 +123,33 @@ to write small reusable R functions for checks and summaries that apply
 to both datasets. The code and vignettes will be available in the public
 GitHub repository, and the completed reports will be published through
 the package’s pkgdown website.
+
+## Appendix: AI Usage
+
+I used ChatGPT to help add the bibliography configuration to my Quarto
+proposal. I provided my proposal.qmd file and two references I had
+selected, with the following prompt:
+
+Here are two references I found for my project (proposal.qmd attached):
+
+Reference 1: Goldstick, Jason E., April Zeoli, Christina Mair, and
+Rebecca M. Cunningham. “US Firearm-Related Mortality: National, State,
+and Population Trends, 1999–2017.” Health Affairs 38, no. 10 (2019):
+1646–1652. https://doi.org/10.1377/hlthaff.2019.00258.
+
+Reference 2: Riddell, Corinne A., Sam Harper, Magdalena Cerdá, et
+al. “Comparison of Rates of Firearm and Nonfirearm Homicide and Suicide
+in Black and White Non-Hispanic Men, by U.S. State.” Annals of Internal
+Medicine 168 (2018): 712–720. https://doi.org/10.7326/M17-2976.
+
+Help me add a bibliography: refs.bib section to my QMD file.
+
+Goldstick, Jason E., April Zeoli, Christina Mair, and Rebecca M.
+Cunningham. 2019. “US Firearm-Related Mortality: National, State, and
+Population Trends, 1999–2017.” *Health Affairs* 38 (10): 1646–52.
+<https://doi.org/10.1377/hlthaff.2019.00258>.
+
+Riddell, Corinne A., Sam Harper, Magdalena Cerdá, and Jay S. Kaufman.
+2018. “Comparison of Rates of Firearm and Nonfirearm Homicide and
+Suicide in Black and White Non-Hispanic Men, by U.S. State.” *Annals of
+Internal Medicine* 168 (10): 712–20. <https://doi.org/10.7326/M17-2976>.

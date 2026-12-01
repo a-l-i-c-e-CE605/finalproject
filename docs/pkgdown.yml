@@ -3,8 +3,9 @@ pkgdown: 2.2.1
 pkgdown_sha: ~
 articles:
   instructions: instructions.html
+  proposal: proposal.html
   stubs: stubs.html
-last_built: 2026-11-18T00:18Z
+last_built: 2026-12-01T17:13Z
 urls:
   reference: https://a-l-i-c-e-CE605.github.io/finalproject/reference
   article: https://a-l-i-c-e-CE605.github.io/finalproject/articles
